@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home</title>
+  <!-- custom css link -->
+  <link rel="stylesheet" href="style.css" />
+  <!--  bootstrap css link -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+  <!-- font awesome cdn link -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <header>
+    <div class="top-header bg-dark">
+      <div class="container py-2">
+        <div class="row">
+          <div class="col-lg-4 col-md-6 col-sm-12">
+            <a href="#" class="text-decoration-none text-light me-4">My Account</a>
+            <a href="#" class="text-decoration-none text-light">Wishlist</a>
+          </div>
+          <div class="col-lg-4 col-md-6 col-sm-12 text-end ms-auto">
+            <a href="login.html" class="text-decoration-none text-light me-4">Login</a>
+            <a href="signup.html" class="text-decoration-none text-light">Register</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container">
+        <a class="navbar-brand" href="#" style="font-size: 30px; font-weight: 700">Dior</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" style="font-size: 18px; font-weight: 500" aria-current="page"
+                href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" style="font-size: 18px; font-weight: 500" href="product.html">Product</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" style="font-size: 18px; font-weight: 500" href="productdetails.html">Product
+                Details</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" style="font-size: 18px; font-weight: 500" href="signup.html">Sign-up</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" style="font-size: 18px; font-weight: 500" href="login.html">Login</a>
+            </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <div class="input-group">
+              <input type="search" class="form-control" placeholder="Search" aria-label="Search" />
+              <span class="input-group-text bg-white">
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </span>
+            </div>
+
+            <a class="ms-3" href="#"><i class="fa-solid fa-cart-shopping text-dark" style="font-size: 25px"></i></a>
+          </form>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- breadcrump start here -->
+
+    <section class="breadcrumb">
+      <div class="container text-center align-content-center">
+        <p class="text-light">
+          <a class="text-light text-decoration-none" href="index.html">Home&nbsp;</a>
+          / &nbsp;Product
+        </p>
+      </div>
+    </section>
+    <!-- breadcrump ends here -->
+
+    <!-- categories & products row start here -->
+
+    <section class="categories-product py-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-3">
+            <div class="list-group">
+              <a href="#" class="list-group-item list-group-item-action active" style="background-color: #001A33;">
+                Sauvage
+              </a>
+              <a href="#" class="list-group-item list-group-item-action">Men's Fragrance</a>
+              <a href="#" class="list-group-item list-group-item-action">Women's Fragrance</a>
+              <a href="#" class="list-group-item list-group-item-action">Skincare</a>
+              <a href="#" class="list-group-item list-group-item-action">Accessories</a>
+            </div>
+          </div>
+
+          <div class="col-md-9">
+            <div class="row g-1">
+
+
+              <div class="col-lg-4 col-md-6 col-sm-12">
+                <div class="">
+                  <img src="assets/images/BS-01.jpeg" class="card-img-top" alt="..." />
+                  <div class="card-body text-center">
+                    <h5 class="card-title mt-4">Sauvage Elixir</h5>
+                    <p class="card-text"><del style="color: rgb(124, 135, 144);">$100</del> $49.99</p>
+                    <button class="btn text-light" style="background-color: #001A33;">Add to Cart</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-lg-4 col-md-6 col-sm-12">
+                <div class="">
+                  <img src="assets/images/BS-2.jpg" class="card-img-top" alt="..." />
+                  <div class="card-body text-center">
+                    <h5 class="card-title mt-4">Sauvage Elixir</h5>
+                    <p class="card-text"><del style="color: rgb(124, 135, 144);">$100</del> $49.99</p>
+                    <button class="btn text-light" style="background-color: #001A33;">Add to Cart</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-lg-4 col-md-6 col-sm-12">
+                <div class="">
+                  <img src="assets/images/BS-3.jpeg" class="card-img-top" alt="..." />
+                  <div class="card-body text-center">
+                    <h5 class="card-title mt-4">Sauvage Elixir</h5>
+                    <p class="card-text"><del style="color: rgb(124, 135, 144);">$100</del> $49.99</p>
+                    <button class="btn text-light" style="background-color: #001A33;">Add to Cart</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 2nd -->
+
+              <div class="mt-5">
+                <div class="row g-1">
+
+
+                  <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="">
+                      <img src="assets/images/BS-4.jpeg" class="card-img-top" alt="..." />
+                      <div class="card-body text-center">
+                        <h5 class="card-title mt-4">Sauvage Elixir</h5>
+                        <p class="card-text"><del style="color: rgb(124, 135, 144);">$100</del> $49.99</p>
+                        <button class="btn text-light" style="background-color: #001A33;">Add to Cart</button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="">
+                      <img src="assets/images/BS-5.jpeg" class="card-img-top" alt="..." />
+                      <div class="card-body text-center">
+                        <h5 class="card-title mt-4">Sauvage Elixir</h5>
+                        <p class="card-text"><del style="color: rgb(124, 135, 144);">$100</del> $49.99</p>
+                        <button class="btn text-light" style="background-color: #001A33;">Add to Cart</button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-lg-4 col-md-6 col-sm-12">
+                    <div class="">
+                      <img src="assets/images/BS-6.jpeg" class="card-img-top" alt="..." />
+                      <div class="card-body text-center">
+                        <h5 class="card-title mt-4">Sauvage Elixir</h5>
+                        <p class="card-text"><del style="color: rgb(124, 135, 144);">$100</del> $49.99</p>
+                        <button class="btn text-light" style="background-color: #001A33;">Add to Cart</button>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+    </section>
+  </main>
+
+  <footer class="bg-dark">
+    <div class="container text-center py-2">
+      <p class="text-light m-0">©2026 Muhammad Suzon.</p>
+    </div>
+  </footer>
+
+  <!-- custom js link -->
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

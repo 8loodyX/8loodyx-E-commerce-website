@@ -1,0 +1,12 @@
+* {
+  font-family: "Lexend";
+}
+@import url("https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap");
+
+.breadcrumb {
+  min-height: 75vh;
+  background-image: url(assets/images/breadcrump-banner.jpeg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+

@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home</title>
+  <!-- custom css link -->
+  <link rel="stylesheet" href="style.css" />
+  <!--  bootstrap css link -->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+  <!-- font awesome cdn link -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+</head>
+
+<body>
+  <header>
+    <div class="top-header bg-dark">
+      <div class="container py-2">
+        <div class="row">
+          <div class="col-lg-4 col-md-6 col-sm-12">
+            <a href="#" class="text-decoration-none text-light me-4">My Account</a>
+            <a href="#" class="text-decoration-none text-light">Wishlist</a>
+          </div>
+          <div class="col-lg-4 col-md-6 col-sm-12 text-end ms-auto">
+            <a href="login.html" class="text-decoration-none text-light me-4">Login</a>
+            <a href="signup.html" class="text-decoration-none text-light">Register</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container">
+        <a class="navbar-brand" href="#" style="font-size: 30px; font-weight: 700">Dior</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" style="font-size: 18px; font-weight: 500" aria-current="page"
+                href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" style="font-size: 18px; font-weight: 500" href="product.html">Product</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" style="font-size: 18px; font-weight: 500" href="productdetails.html">Product
+                Details</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" style="font-size: 18px; font-weight: 500" href="signup.html">Sign-up</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" style="font-size: 18px; font-weight: 500" href="login.html">Login</a>
+            </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <div class="input-group">
+              <input type="search" class="form-control" placeholder="Search" aria-label="Search" />
+              <span class="input-group-text bg-white">
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </span>
+            </div>
+
+            <a class="ms-3" href="#"><i class="fa-solid fa-cart-shopping text-dark" style="font-size: 25px"></i></a>
+          </form>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- home slider section -->
+  <section class="home-slider">
+    <div id="carouselExample" class="carousel slide">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="assets/images/slider-1.jpeg" class="d-block w-100" alt="..." />
+        </div>
+        <div class="carousel-item">
+          <img src="assets/images/slider-2.jpg" class="d-block w-100" alt="..." />
+        </div>
+        <div class="carousel-item">
+          <img src="assets/images/slider-1.jpeg" class="d-block w-100" alt="..." />
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </section>
+  <!-- Best seller starts here -->
+  <section class="best-seller">
+    <div class="">
+      <h2 class="py-5 text-center">Best Seller</h2>
+
+      <div class="row g-1">
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="">
+            <img src="assets/images/BS-01.jpeg" class="card-img-top" alt="..." />
+            <div class="card-body text-center">
+              <h5 class="card-title mt-4">Sauvage Elixir</h5>
+              <p class="card-text mt-2" style="color: #969393">
+                Elixir - Spicy, Fresh and Woody Notes
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="">
+            <img src="assets/images/BS-2.jpg" class="card-img-top" alt="..." />
+            <div class="card-body text-center">
+              <h5 class="card-title mt-4">Sauvage Parfum</h5>
+              <p class="card-text mt-2" style="color: #969393">
+                Elixir - Spicy, Fresh and Woody NotesIntensity
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="">
+            <img src="assets/images/BS-3.jpeg" class="card-img-top" alt="..." />
+            <div class="card-body text-center">
+              <h5 class="card-title mt-4">Sauvage Elixir</h5>
+              <p class="card-text mt-2" style="color: #969393">
+                Parfum - Citrus and Woody Notes - Refillable
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-1 py-5">
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="">
+            <img src="assets/images/BS-4.jpeg" class="card-img-top" alt="..." />
+            <div class="card-body text-center">
+              <h5 class="card-title mt-4">Sauvage Eau de Toilette</h5>
+              <p class="card-text mt-2" style="color: #969393">
+                Eau de Toilette - Fresh, Citrus and Woody Notes
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="">
+            <img src="assets/images/BS-5.jpeg" class="card-img-top" alt="..." />
+            <div class="card-body text-center">
+              <h5 class="card-title mt-4">Sauvage</h5>
+              <p class="card-text mt-2" style="color: #969393">
+                Eau de Parfum and Skincare for Men
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="">
+            <img src="assets/images/BS-6.jpeg" class="card-img-top" alt="..." />
+            <div class="card-body text-center">
+              <h5 class="card-title mt-4">Dior Homme Parfum</h5>
+              <p class="card-text mt-2" style="color: #969393">
+                Fragrance - Ambery, Woody and Floral Notes
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- new product starts here -->
+  <section class="best-seller">
+    <div class="">
+      <h2 class="py-5 text-center">New Products</h2>
+
+      <div class="row g-1">
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="">
+            <img src="assets/images/BS-01.jpeg" class="card-img-top" alt="..." />
+            <div class="card-body text-center">
+              <h5 class="card-title mt-4">Sauvage Elixir</h5>
+              <p class="card-text mt-2" style="color: #969393">
+                Elixir - Spicy, Fresh and Woody NotesIntensity
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="">
+            <img src="assets/images/BS-2.jpg" class="card-img-top" alt="..." />
+            <div class="card-body text-center">
+              <h5 class="card-title mt-4">Sauvage Parfum</h5>
+              <p class="card-text mt-2" style="color: #969393">
+                Elixir - Spicy, Fresh and Woody NotesIntensity
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="">
+            <img src="assets/images/BS-3.jpeg" class="card-img-top" alt="..." />
+            <div class="card-body text-center">
+              <h5 class="card-title mt-4">Sauvage Elixir</h5>
+              <p class="card-text mt-2" style="color: #969393">
+                Parfum - Citrus and Woody Notes - Refillable
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-1 py-5">
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="">
+            <img src="assets/images/BS-4.jpeg" class="card-img-top" alt="..." />
+            <div class="card-body text-center">
+              <h5 class="card-title mt-4">Sauvage Eau de Toilette</h5>
+              <p class="card-text mt-2" style="color: #969393">
+                Eau de Toilette - Fresh, Citrus and Woody Notes
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="">
+            <img src="assets/images/BS-5.jpeg" class="card-img-top" alt="..." />
+            <div class="card-body text-center">
+              <h5 class="card-title mt-4">Sauvage</h5>
+              <p class="card-text mt-2" style="color: #969393">
+                Eau de Parfum and Skincare for Men
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 col-sm-12">
+          <div class="">
+            <img src="assets/images/BS-6.jpeg" class="card-img-top" alt="..." />
+            <div class="card-body text-center">
+              <h5 class="card-title mt-4">Dior Homme Parfum</h5>
+              <p class="card-text mt-2" style="color: #969393">
+                Fragrance - Ambery, Woody and Floral Notes
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-dark">
+    <div class="container text-center py-2">
+      <p class="text-light m-0">©2026 Muhammad Suzon.</p>
+    </div>
+  </footer>
+
+  <!-- custom js link -->
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
